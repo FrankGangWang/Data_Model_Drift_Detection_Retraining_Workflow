@@ -1,0 +1,7 @@
+# ML Model Monitoring, Drift Detection, and Automated Retraining Workflows
+https://github.com/iQuantC/Data_Model_Drift_Detection_Retraining_Workflow
+
+
+git remote set-url origin http://github.com/YOU/YOUR_REPO
+## create my own repo with URL: https://github.com/FrankGangWang/Data_Model_Drift_Detection_Retraining_Workflow.git
+git remote set-url origin https://github.com/FrankGangWang/Data_Model_Drift_Detection_Retraining_Workflow.git
